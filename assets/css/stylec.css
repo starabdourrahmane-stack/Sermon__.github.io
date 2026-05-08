@@ -11,7 +11,14 @@ body{
     min-height: 100vh;
     padding: 20px;
 }
+.topnav{
+      margin-top: 14px;
 
+}
+.topnav>a{
+    color: white;
+    list-style: none;
+}
 .form-container{
     background: rgba(203, 200, 200, 0.704);
     padding: 30px;
@@ -113,4 +120,7 @@ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     justify-content: space-between;
     opacity: 400px;
     justify-content: center;
+    }
+    .icne{
+        
     }
